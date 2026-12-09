@@ -11,7 +11,7 @@ My project can:
 - Use a while loop to repeat reflections.
 - Use a break statement to end the while-loops.
 
-###  Attributions
+###  resources
 I used this document for my research: https://drive.google.com/file/d/1hjpGvHalK8bMrD8j9-ndFvrQo-Yi_lVz/view 
 ---
 
